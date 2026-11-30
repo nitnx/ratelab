@@ -1,0 +1,5 @@
+node_modules
+dist
+demo/*.png
+demo/*.mp4
+*.log

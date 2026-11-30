@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#070a10"/>
+  <rect x="32" y="32" width="1216" height="656" rx="16" fill="#0e1420" stroke="#23314c" stroke-width="3"/>
+  <rect x="32" y="32" width="1216" height="90" rx="16" fill="#141c2d" stroke="#10b981" stroke-width="4"/>
+  <text x="64" y="90" fill="#10b981" font-family="DejaVu Sans, sans-serif" font-size="33" font-weight="800">02 // ATOMIC REDIS LUA PRODUCTION CODEGEN</text>
+  <text x="64" y="200" fill="#eef2ff" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="600">Generates Copy-Ready Atomic Redis HMGET / INCR Lua Scripts</text><text x="64" y="285" fill="#67e8f9" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="600">Synced live to Capacity, Refill/Leak Rate, &amp; Window Length sliders</text><text x="64" y="370" fill="#f59e0b" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="600">Handles Webhook Retry Storms &amp; Custom 30 RPS Burst Injection</text><text x="64" y="455" fill="#10b981" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="600">Zero API keys needed — executes deterministically in browser</text>
+  <text x="64" y="655" fill="#8ea0ba" font-family="DejaVu Sans Mono, monospace" font-size="18">RateLab | Silicon Valley Buildathon | github.com/nitnx/ratelab</text>
+</svg>
